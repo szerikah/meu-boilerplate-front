@@ -61,4 +61,4 @@ As instruções de cada agente ficam armazenadas nos arquivos Markdown de *skill
 
 ---
 
-Desenvolvido por [**Érika de Souza Leite**](https://github.com/szerikah).
+Desenvolvido por [**Érika Souza**](https://github.com/szerikah).
